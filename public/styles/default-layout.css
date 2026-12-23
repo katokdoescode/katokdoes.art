@@ -43,3 +43,23 @@ ul {
   navigation: auto;
   types: slide, forwards;
 }
+
+.button-link {
+  display: inline-block;
+  padding: 0.6em 1.2em;
+  border: 2px solid var(--color-main);
+  background: var(--color-main);
+  color: var(--color-bg-main);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button-link:hover {
+  background: var(--color-bg-main);
+  color: var(--color-main);
+}
+
+.button-link:focus-visible {
+  outline: 3px solid var(--color-main);
+  outline-offset: 3px;
+}
